@@ -14,7 +14,7 @@
 
 FROM debian:12
 
-#==================
+#=================
 # Basic C core dependencies
 
 # C/C++ dependencies according to https://github.com/grpc/grpc/blob/master/BUILDING.md
@@ -77,6 +77,7 @@ RUN /bin/bash -l -c "rvm use --default ruby-4.1.0"
 RUN /bin/bash -l -c "echo 'gem: --no-document' > ~/.gemrc"
 RUN /bin/bash -l -c "echo 'export PATH=/usr/local/rvm/bin:$PATH' >> ~/.bashrc"
 RUN /bin/bash -l -c "echo 'rvm --default use ruby-4.1.0' >> ~/.bashrc"
+
 
 # Define the default command.
 CMD ["bash"]
